@@ -1,0 +1,5 @@
+
+{
+  "name": "PublickCuan Veo",
+  "description": "A web application to generate high-quality videos from text prompts and reference images using the latest VEO model from Google's Gemini API. Customize aspect ratio, sound, and resolution for your perfect video."
+}
